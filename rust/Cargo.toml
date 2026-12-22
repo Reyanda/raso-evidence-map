@@ -1,0 +1,16 @@
+[package]
+name = "raso_evidence_map_core"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency pure-Rust core logic for RASO Evidence Map"
+
+[lib]
+name = "raso_evidence_map_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = "symbols"
